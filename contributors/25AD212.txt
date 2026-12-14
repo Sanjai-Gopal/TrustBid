@@ -1,0 +1,7 @@
+Name: Sanjai Gopal
+College: Sri Krishna College of Engineering and Technology
+Roll Number: 25AD212
+Branch: B.Tech AIDS
+Year: 1st Year (2025-2029)
+GitHub Username: Sanjai-Gopal
+One Line About Yourself: First-year AI & Data Science student excited to build decentralized apps and contribute to OpenCode '26.
